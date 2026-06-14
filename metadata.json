@@ -1,0 +1,6 @@
+{
+  "name": "MUKBANG Nâg cấp có mục sao chép",
+  "description": "",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
